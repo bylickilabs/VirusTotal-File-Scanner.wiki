@@ -89,5 +89,3 @@ If something doesn't work, verify:
 - Internet connection is active
 - `pyarmor_runtime.pyd` is present
 - File is not locked or in use
-
-See the [Troubleshooting](./Troubleshooting.md) page for more help.
