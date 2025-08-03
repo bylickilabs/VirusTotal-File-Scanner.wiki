@@ -28,8 +28,7 @@ VirusTotal-File-Scanner/
 │   └── scanner.log
 
 └── wiki/                        # Markdown-based wiki (optional)
-    ├── en/
-    └── de/
+    └── en/
 ```
 
 ---
